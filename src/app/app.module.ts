@@ -4,11 +4,13 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { InterpolationComponent } from './modules/interpolation/interpolation/interpolation.component';
+import { CustomComponent } from './modules/customComponent/customer.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    InterpolationComponent
+    InterpolationComponent,
+    CustomComponent
   ],
   imports: [
     BrowserModule,
