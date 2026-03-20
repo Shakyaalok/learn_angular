@@ -5,12 +5,14 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { InterpolationComponent } from './modules/interpolation/interpolation/interpolation.component';
 import { CustomComponent } from './modules/customComponent/customer.component';
+import { FunctionComponent } from './modules/function/function/function.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     InterpolationComponent,
-    CustomComponent
+    CustomComponent,
+    FunctionComponent
   ],
   imports: [
     BrowserModule,
